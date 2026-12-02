@@ -346,7 +346,7 @@
         kicker: "EMAIL DELIVERABILITY DNS",
         title: "InboxShield v7.0 Email Auth Grade",
         desc: "Live SPF 10-lookup, DKIM, DMARC, MTA-STS & DNSBL deliverability score.",
-        svg: "https://inbox.shipbastion.com/badge/inbox/" + enc + ".svg",
+        svg: "https://inbox.shipbastion.com/api/badge.svg?domain=" + enc,
         link: "https://inbox.shipbastion.com/?domain=" + enc,
         alt: "InboxShield Email Security"
       },
@@ -415,7 +415,7 @@
         var ib = (d.engines && d.engines.inboxshield) || {};
         var cr = (d.engines && d.engines.citeready) || {};
         var co = d.checkout || {};
-        var suiteUrl = co.completeSuite5Usd || "https://agentarenastudi.gumroad.com/l/omniforge-launch-stack?wanted=true";
+        var suiteUrl = co.completeSuite5Usd || "https://shipbastion.com/#pricing";
         var issues = typeof ov.totalIssues === "number" ? ov.totalIssues : 0;
         var headline = issues > 0
           ? ("Want your badge to turn Grade A+? Fix " + issues + " live issue" + (issues === 1 ? "" : "s") + " on " + (d.domain || host))

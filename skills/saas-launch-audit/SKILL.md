@@ -36,6 +36,6 @@ npx -y github:zColdWater/mcp-launch-audit
 
 - **CI / Automation:** `uses: zColdWater/vibeshield-action@v1 + inboxshield-action@v1 + citeready-action@v1`
 - **Free Interactive Web Workbench:** https://shipbastion.com/?ref=skill-saas-launch-audit
-- **Full Copy-Paste Fix Unlock ($5 Complete Suite Launch Special (reg. $29, one-time)):** https://agentarenastudi.gumroad.com/l/omniforge-launch-stack?wanted=true
+- **Full Copy-Paste Fix Unlock ($5 Complete Suite Launch Special (reg. $29, one-time)):** https://shipbastion.com/#pricing
 - **Black Friday 2026 Developer Deal Stack ($2 Single / $5 Complete Suite — 83% OFF):** https://zcoldwater.github.io/omniforge-skills/black-friday-2026-developer-security-deal.html
-- **OmniForge 3-in-1 Complete Suite ($5 Launch Special, reg. $29 — Unlocks VibeShield + InboxShield + CiteReady):** https://agentarenastudi.gumroad.com/l/omniforge-launch-stack?wanted=true
+- **OmniForge 3-in-1 Complete Suite ($5 Launch Special, reg. $29 — Unlocks VibeShield + InboxShield + CiteReady):** https://shipbastion.com/#pricing
